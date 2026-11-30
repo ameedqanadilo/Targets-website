@@ -1,0 +1,207 @@
+[
+ {
+  "key": "2026-12-01-0900",
+  "name": "W8-DISCOUNT-ASK",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-01-1700",
+  "name": "W8-TRY-WHAT",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-01-2300",
+  "name": "W8-AB-FIRST-FRAME",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-02-0900",
+  "name": "W8-SIZE-ASK",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-02-1700",
+  "name": "W8-LOCATION",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-02-2300",
+  "name": "W8-BUDGET-5",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-03-0900",
+  "name": "W8-COD",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-03-1100",
+  "name": "W8-AB-PRICE-DM",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-03-1700",
+  "name": "W8-FRIDAY-OFF",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-03-1900",
+  "name": "W8-NIGHT-7MSG",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-03-2300",
+  "name": "W8-AD-NO-MSG",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-04-0900",
+  "name": "W8-LATE-REPLY",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-04-1100",
+  "name": "W8-WHERE-ORDER",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-04-1700",
+  "name": "W8-PRICE-BOT",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-04-1900",
+  "name": "W8-LOSS-SLOW",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-04-2300",
+  "name": "W8-AB-REPLY-LONG",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-05-0900",
+  "name": "W8-HIGHLIGHTS",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-05-1100",
+  "name": "W8-BIO-3SEC",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-05-1700",
+  "name": "W8-BOOKING",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-05-1900",
+  "name": "W8-SAME-Q",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-05-2300",
+  "name": "W8-POST-TIME",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-06-0900",
+  "name": "W8-PIN-POSTS",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-06-1100",
+  "name": "W8-DECEMBER",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-06-1700",
+  "name": "W8-RESTAURANT",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-06-1900",
+  "name": "W8-REVIEW-ASK",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-06-2300",
+  "name": "W8-COMPETITOR",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-07-0900",
+  "name": "W8-OUT-OF-STOCK",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-07-1100",
+  "name": "W8-AB-VIDEO-PHOTO",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-07-1700",
+  "name": "W8-SAME-MINUTE",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-07-1900",
+  "name": "W8-WHOLESALE",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-07-2300",
+  "name": "W8-AB-OFFER",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-08-0900",
+  "name": "W8-THANKS-MSG",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-08-1100",
+  "name": "W8-CAPTION-FIRST5",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-08-1700",
+  "name": "W8-OWNER-CONTROL",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-08-1900",
+  "name": "W8-TRY-WEEK",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-08-2300",
+  "name": "W8-REEL-LENGTH",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-09-0900",
+  "name": "W8-PRICE-RANGE",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-09-1100",
+  "name": "W8-DELIVERY-CLEAR",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-09-1700",
+  "name": "W8-ORDER-STATUS",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-09-1900",
+  "name": "W8-MULTI-LANG",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-09-2300",
+  "name": "W8-GIFT-SEASON",
+  "bed": "A"
+ }
+]

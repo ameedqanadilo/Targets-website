@@ -1,0 +1,38 @@
+<!doctype html>
+<html dir="rtl"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Alex;src:url(fonts/fontsource-alexandria-5.3.0/files/alexandria-arabic-800-normal.woff2);font-weight:800;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
+@font-face{font-family:Alex;src:url(fonts/fontsource-alexandria-5.3.0/files/alexandria-arabic-900-normal.woff2);font-weight:900;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
+@font-face{font-family:Alex;src:url(fonts/fontsource-alexandria-5.3.0/files/alexandria-arabic-700-normal.woff2);font-weight:700;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
+@font-face{font-family:Alex;src:url(fonts/fontsource-alexandria-5.3.0/files/alexandria-arabic-400-normal.woff2);font-weight:400;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
+@font-face{font-family:Nun;src:url(fonts/fontsource-nunito-sans-5.3.0/files/nunito-sans-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Nun;src:url(fonts/fontsource-nunito-sans-5.3.0/files/nunito-sans-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:Nun;src:url(fonts/fontsource-nunito-sans-5.3.0/files/nunito-sans-latin-700-normal.woff2);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:Nun,Alex,"Noto Color Emoji",sans-serif}
+.sl{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:110px 80px;text-align:center}
+.dark{background:radial-gradient(circle at 50% 30%,#2a1212,#141414 70%);color:#fff}
+.red{background:#FF4343;color:#fff}.light{background:#F6EFE9;color:#151515}
+.badge{position:absolute;top:56px;left:56px;background:#fff;border-radius:60px;padding:12px 26px 12px 18px;display:flex;align-items:center;gap:10px;direction:ltr;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+.badge img{width:44px}.badge b{font:900 30px Nun;color:#111;letter-spacing:1px}
+.pg{direction:ltr;position:absolute;bottom:56px;left:0;right:0;font:800 28px Nun,Alex;opacity:.6}
+.h{font:900 92px/1.25 Nun,Alex}.h.s{font-size:76px}
+.stk{display:inline-block;background:#fff;color:#111;font:900 70px/1.35 Nun,Alex;padding:10px 34px;border-radius:14px;transform:rotate(-1.5deg);box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.stkr{display:inline-block;background:#FF4343;color:#fff;font:900 70px/1.35 Nun,Alex;padding:10px 34px;border-radius:14px;transform:rotate(1.5deg);box-shadow:0 10px 30px rgba(0,0,0,.2);margin-top:18px}
+.num{font:900 220px/1 Nun;color:#FF4343;margin-bottom:20px}.red .num{color:#fff}
+.t{font:900 70px/1.3 Nun,Alex;margin-bottom:34px}
+.b{font:700 46px/1.6 Nun,Alex;opacity:.9;max-width:880px}
+.ex{display:inline-block;margin-top:40px;background:rgba(0,0,0,.08);font:700 28px Nun,Alex;padding:8px 20px;border-radius:30px}
+.dark .ex,.red .ex{background:rgba(255,255,255,.15)}
+.cta{margin-top:50px;background:#25D366;color:#fff;border-radius:80px;padding:28px 50px;font:900 50px Nun,Alex}
+.sw{position:absolute;bottom:110px;left:0;right:0;font:800 34px Nun,Alex;opacity:.7}
+</style></head><body><div id="r"></div>
+<script>
+function show(d,i){const s=d.slides[i],n=d.slides.length;let h='';
+ const bg=s.bg||(i==0?'dark':i==n-1?'red':'light');
+ if(s.k=='cover')h=`<div class="h">${s.a}</div><div><span class="stkr">${s.b}</span></div><div class="sw">اسحب ←</div>`;
+ else if(s.k=='pt')h=`<div class="num">${s.n}</div><div class="t">${s.t}</div><div class="b">${s.b||''}</div>${s.ex?'<span class="ex">* مثال توضيحي</span>':''}`;
+ else h=`<div class="h s">${s.a}</div>${s.b?`<div class="b" style="margin-top:30px">${s.b}</div>`:''}${s.cta?`<div class="cta">💬 ${s.cta}</div>`:''}`;
+ document.getElementById('r').innerHTML=`<div class="sl ${bg}">${h}<div class="badge"><img src="icon.svg"><b>TARGETS</b></div><div class="pg">${i+1} / ${n}</div></div>`;}
+</script></body></html>
