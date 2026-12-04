@@ -1,0 +1,332 @@
+[
+ {
+  "key": "2026-12-10-0900",
+  "name": "W9-COMMENT-PRICE",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-10-1700",
+  "name": "W9-NIGHT-SIZE",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-10-1900",
+  "name": "W9-DELIVERY-WHEN",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-11-0900",
+  "name": "W9-PHOTO-DARK",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-11-1700",
+  "name": "W9-PRICE-VOICE",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-11-1900",
+  "name": "W9-NO-PRICE-POST",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-12-0900",
+  "name": "W9-WRONG-ADDRESS",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-12-1700",
+  "name": "W9-WHERE-STORE",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-12-1900",
+  "name": "W9-FRIDAY-BOOK",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-13-0900",
+  "name": "W9-STOCK-PHOTO",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-13-1700",
+  "name": "W9-RESERVE-PAY",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-13-1900",
+  "name": "W9-FIRST-REPLY-HI",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-14-0900",
+  "name": "W9-BULK-DISCOUNT",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-14-1700",
+  "name": "W9-SAME-QS",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-14-1900",
+  "name": "W9-UPSELL",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-15-0900",
+  "name": "W9-AD-WRONG-CITY",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-15-1700",
+  "name": "W9-THANKS-REVIEW",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-15-1900",
+  "name": "W9-LONG-CAPTION",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-16-0900",
+  "name": "W9-CANCEL-ORDER",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-16-1700",
+  "name": "W9-PRICE-LIST-BOT",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-16-1900",
+  "name": "W9-SOLD-OUT-NOTIFY",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-17-0900",
+  "name": "W9-REELS-NO-TEXT",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-17-1700",
+  "name": "W9-PAY-METHODS",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-17-1900",
+  "name": "W9-OLD-CUSTOMERS",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-18-0900",
+  "name": "W9-FAKE-LIKES",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-18-1700",
+  "name": "W9-AFTER-HOURS-ORDER",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-18-1900",
+  "name": "W9-BARGAIN",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-19-0900",
+  "name": "W9-STORY-ONLY-PRODUCTS",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-19-1700",
+  "name": "W9-SIZE-CHART",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-19-1900",
+  "name": "W9-NO-REPLY-COMMENTS",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-20-0900",
+  "name": "W9-OFFER-CONFUSING",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-20-1700",
+  "name": "W9-BOT-HANDOFF",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-20-1900",
+  "name": "W9-CONFIRM-ORDER",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-21-0900",
+  "name": "W9-TOO-MANY-PRODUCTS",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-21-1700",
+  "name": "W9-LATE-SORRY",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-21-1900",
+  "name": "W9-PROFILE-PHOTO",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-22-0900",
+  "name": "W9-CHRISTMAS-WRAP",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-22-1700",
+  "name": "W9-THREE-AT-ONCE",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-22-1900",
+  "name": "W9-GIFT-DEADLINE",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-23-0900",
+  "name": "W9-BOOST-WRONG",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-23-1700",
+  "name": "W9-BUSY-REPLY",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-23-1900",
+  "name": "W9-HIGHLIGHTS-EMPTY",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-24-0900",
+  "name": "W9-FAST-DELIVERY",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-24-1700",
+  "name": "W9-XMAS-RUSH",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-24-1900",
+  "name": "W9-PHOTO-REQUEST",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-25-0900",
+  "name": "W9-HOLIDAY-CLOSED",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-25-1700",
+  "name": "W9-GIFT-CARD",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-25-1900",
+  "name": "W9-REVIEW-SCREEN",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-26-0900",
+  "name": "W9-PRICE-CHANGE",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-26-1700",
+  "name": "W9-BOXING-DAY",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-26-1900",
+  "name": "W9-EXCHANGE",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-27-0900",
+  "name": "W9-ONE-ACCOUNT",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-27-1700",
+  "name": "W9-SHIPPING-COST",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-27-1900",
+  "name": "W9-DAILY-NUMBERS",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-28-0900",
+  "name": "W9-WINTER-STOCK",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-28-1700",
+  "name": "W9-NEW-YEAR-ORDERS",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-28-1900",
+  "name": "W9-COD-REFUSE",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-29-0900",
+  "name": "W9-RECAP-YEAR",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-29-1700",
+  "name": "W9-NEW-YEAR-MSG",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-29-1900",
+  "name": "W9-PLAN-2027",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-30-0900",
+  "name": "W9-LAST-MINUTE-AD",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-30-1700",
+  "name": "W9-BOT-TRY",
+  "bed": "B"
+ },
+ {
+  "key": "2026-12-30-1900",
+  "name": "W9-BOT-WHAT-NEED",
+  "bed": "C"
+ },
+ {
+  "key": "2026-12-31-0900",
+  "name": "W9-COUNTDOWN",
+  "bed": "D"
+ },
+ {
+  "key": "2026-12-31-1700",
+  "name": "W9-FIRST-ORDER-2027",
+  "bed": "A"
+ },
+ {
+  "key": "2026-12-31-1900",
+  "name": "W9-THANK-FOLLOWERS",
+  "bed": "B"
+ }
+]
