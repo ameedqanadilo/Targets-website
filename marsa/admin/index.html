@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://esm.sh; connect-src 'self' https://*.supabase.co; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+<meta name="color-scheme" content="light">
+<title>لوحة الإدارة — حكايا المرسى</title>
+<link rel="stylesheet" href="admin.css">
+<script type="module" src="admin.js"></script>
+</head>
+<body>
+<header class="top">
+  <strong id="title">لوحة الإدارة — حكايا المرسى</strong>
+  <span class="spacer"></span>
+  <button type="button" id="lang" class="ghost">English</button>
+  <button type="button" id="signout" class="ghost" hidden></button>
+</header>
+<nav id="tabs" class="tabs" hidden></nav>
+<main id="main" role="tabpanel"></main>
+<div id="toast" class="toast" role="status" hidden></div>
+<dialog id="confirm"><p id="confirm-text"></p><div class="row"><button type="button" id="confirm-ok"></button><button type="button" id="confirm-cancel" class="ghost"></button></div></dialog>
+</body>
+</html>
