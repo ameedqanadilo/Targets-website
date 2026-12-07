@@ -9,6 +9,7 @@ await page.addScriptTag({path:'/home/claude/reels/reels2.js'});
 await page.addScriptTag({path:'/home/claude/reels/reels3.js'});
 await page.addScriptTag({path:'/home/claude/reels/reels4.js'});
 await page.addScriptTag({path:'/home/claude/reels/w9_data.js'});
+if(process.env.SAFE)await page.evaluate(()=>{window.SAFE=1});
 const dur=await page.evaluate(([n,l])=>{const c=getReel(n,l);build(c);return c.dur},[name,lang]);
 await page.evaluate(()=>document.fonts.ready);
 if(stillsArg){ for(const t of stillsArg.split(',')){await page.evaluate(x=>render(x),+t);await page.screenshot({path:`${out}_${t}.jpg`,type:'jpeg',quality:85});} await browser.close(); process.exit(0);}

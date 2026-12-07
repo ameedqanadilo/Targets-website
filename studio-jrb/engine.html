@@ -12,6 +12,7 @@
 html,body{width:1080px;height:1920px;overflow:hidden;background:#161616}
 body{font-family:Nun,Alex,"Noto Color Emoji",sans-serif;color:#fff}
 body.ltr{direction:ltr}
+#root{position:fixed;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
 .scene{position:absolute;inset:0;opacity:0}
 .bg-dark{background:radial-gradient(ellipse at 50% 25%,#2a1418 0%,#161616 60%)}
 .bg-red{background:#FF4343}
@@ -83,6 +84,8 @@ body.ltr .b.in{align-self:flex-start}
 .cap .dim{color:#aaa}
 .push{margin:0 60px;background:rgba(255,255,255,.95);color:#111;border-radius:34px;padding:26px 30px;display:flex;gap:22px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .push i{width:84px;height:84px;border-radius:20px;background:#229ED9;color:#fff;font-style:normal;font-size:46px;display:flex;align-items:center;justify-content:center;flex:none}
+.sf{position:absolute;inset:0;transform:scale(.84);transform-origin:50% 47%}
+body.safe .badge{top:215px;left:150px;transform:scale(.84);transform-origin:0 0}
 .push .t{font:800 30px Nun,Alex;color:#666}.push .m{font:800 40px Nun,Alex}
 </style></head><body>
 <div class="badge" id="badge"><img src="icon.svg"><b>TARGETS</b></div>
@@ -96,6 +99,7 @@ function build(cfg){
   const root=document.getElementById('root');
   cfg.scenes.forEach(sc=>{
     const d=document.createElement('div');d.className='scene '+(sc.bg||'bg-dark');d.innerHTML=sc.html;root.appendChild(d);
+    if(window.SAFE){document.body.classList.add('safe');const w=document.createElement('div');w.className='sf';[...d.children].forEach(c=>{if(!c.matches('.paper,.rings'))w.appendChild(c)});d.appendChild(w);}
     const items=[...d.querySelectorAll('[data-t]')].map(e=>({e,t:+e.dataset.t,k:e.dataset.k||'up',o:e.dataset.o?+e.dataset.o:null}));
     SCENES.push({d,s:sc.s,e:sc.e,items,light:sc.bg==='bg-light'});
   });

@@ -1,0 +1,73 @@
+<!doctype html>
+<html dir="rtl"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Alex;src:url(fonts/fontsource-alexandria-5.3.0/files/alexandria-arabic-900-normal.woff2);font-weight:900}
+@font-face{font-family:Alex;src:url(fonts/fontsource-alexandria-5.3.0/files/alexandria-arabic-800-normal.woff2);font-weight:800}
+@font-face{font-family:Alex;src:url(fonts/fontsource-alexandria-5.3.0/files/alexandria-arabic-700-normal.woff2);font-weight:700}
+@font-face{font-family:Alex;src:url(fonts/fontsource-alexandria-5.3.0/files/alexandria-arabic-400-normal.woff2);font-weight:400}
+@font-face{font-family:Nun;src:url(fonts/fontsource-nunito-sans-5.3.0/files/nunito-sans-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Nun;src:url(fonts/fontsource-nunito-sans-5.3.0/files/nunito-sans-latin-700-normal.woff2);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{--bg:#0b0b0b;--fg:#fff;--q:#b9b9b9;--sub:#8a8a8a;--line:rgba(255,255,255,.75);background:var(--bg);font-family:Alex,Nun,sans-serif;color:var(--fg)}
+body.light{--bg:#f3f1ec;--fg:#121212;--q:#6d6d6d;--sub:#7a7a7a;--line:rgba(0,0,0,.6)}
+/* everything that matters lives inside x 120–960, y 560–1330 (safe on tall phones + IG/TikTok buttons) */
+#stage{position:absolute;inset:0}
+#txt{position:absolute;left:150px;right:150px;top:560px;height:470px;display:flex;align-items:center;justify-content:center;text-align:center}
+.w{position:absolute;left:0;right:0;font-weight:900;line-height:1.25;will-change:transform,opacity,filter}
+.q{font-size:100px;color:var(--q)}
+.q.s{font-size:86px}
+.a{font-size:190px;color:var(--fg);letter-spacing:-2px}
+.a.s{font-size:150px}
+.dot{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:#FF3B3B;margin-right:.06em;vertical-align:baseline}
+#brand{position:absolute;left:120px;right:120px;top:1090px;text-align:center}
+#brand .lg{display:inline-flex;align-items:center;gap:16px;direction:ltr}
+#brand img{width:52px;height:54px}
+#brand b{font:900 54px Nun;letter-spacing:3px;color:var(--fg)}
+#brand p{margin-top:22px;font:700 30px Alex;color:var(--sub);letter-spacing:1px;word-spacing:6px}
+#cta{position:absolute;left:120px;right:120px;top:1250px;text-align:center;font:800 40px Alex;color:var(--fg);opacity:0}
+#cta span{background:#FF3B3B;color:#fff;padding:8px 26px 12px;border-radius:14px;display:inline-block}
+#note{position:absolute;left:120px;right:120px;top:1360px;text-align:center;font:700 24px Alex;color:var(--sub);opacity:0}
+svg{position:absolute;inset:0}
+</style></head><body>
+<div id="stage">
+<svg width="1080" height="1920"><line id="ln" x1="540" y1="-320" x2="540" y2="880" stroke="var(--line)" stroke-width="3"/><circle id="ball" cx="540" cy="880" r="24" fill="#FF3B3B"/></svg>
+<div id="txt"></div>
+<div id="brand"><div class="lg"><img id="ic" src="icon-white.svg"><b>TARGETS</b></div><p id="svc"></p></div>
+<div id="cta"></div><div id="note"></div>
+</div>
+<script>
+const E=x=>x<0?0:x>1?1:1-Math.pow(1-x,3), C=x=>Math.max(0,Math.min(1,x));
+let K,W=[],DUR,P=3.0,S0=0.15,SW=1.9;
+function build(k){K=k;if(k.light){document.body.classList.add('light');document.getElementById('ic').src='icon.svg'}
+ document.getElementById('svc').textContent=k.svc||'إعلانات · مواقع ومتاجر · محتوى · رد آلي';
+ if(k.cta)document.getElementById('cta').innerHTML='<span>'+k.cta+'</span>';
+ if(k.note)document.getElementById('note').textContent=k.note;
+ const box=document.getElementById('txt');
+ k.pairs.forEach(([q,a],i)=>{
+  const dq=document.createElement('div');dq.className='w q'+(q.length>18?' s':'');dq.textContent=q;box.appendChild(dq);
+  const da=document.createElement('div');da.className='w a'+(a.length>5?' s':'');da.innerHTML=a+'<span class="dot"></span>';box.appendChild(da);
+  W.push({dq,da,s:S0+i*P,last:i===k.pairs.length-1});});
+ DUR=S0+k.pairs.length*P+1.9; return DUR;}
+function render(t){
+ // pendulum crosses the middle exactly at each swap; settles at the end
+ const lastSwap=W[W.length-1].s+SW, damp=t>lastSwap?Math.exp(-(t-lastSwap)*1.6):1;
+ const rest=t>lastSwap?-0.32*(1-damp):0, th=0.36*damp*Math.sin(2*Math.PI*(t-(S0+SW))/(2*P))+rest, L=1200;
+ const bx=540+L*Math.sin(th), by=-320+L*Math.cos(th);
+ ln.setAttribute('x2',bx);ln.setAttribute('y2',by);ball.setAttribute('cx',bx);ball.setAttribute('cy',by);
+ const dir=Math.cos(2*Math.PI*(t-(S0+SW))/(2*P))>0?1:-1;
+ W.forEach(({dq,da,s,last},i)=>{
+  const lt=t-s, inQ=i===0?1:E(lt/0.35), outQ=1-E((lt-SW+0.12)/0.28);
+  const oq=(lt<0&&i>0)||lt>SW+0.3?0:Math.min(inQ,outQ);
+  dq.style.opacity=oq; dq.style.filter=`blur(${(1-outQ)*14}px)`;
+  dq.style.transform=`translateX(${(1-outQ)*70*dir}px) translateY(${(1-inQ)*40}px)`;
+  const pa=(lt-SW)/0.32, end=last?9:P-SW-0.05, oa=lt<SW||lt>SW+end+0.25?0:Math.min(E(pa),1-E((lt-SW-end)/0.25));
+  da.style.opacity=oa; da.style.filter=`blur(${(1-E(pa))*10}px)`;
+  da.style.transform=`scale(${1.12-0.12*E(pa)})`;
+  const dot=da.querySelector('.dot');dot.style.transform=`scale(${C((lt-SW-0.18)/0.18)*(1+0.25*Math.exp(-Math.max(0,lt-SW-0.36)*8))})`;
+ });
+ const ls=W[W.length-1].s+SW;
+ cta.style.opacity=E((t-ls-0.5)/0.4); cta.style.transform=`translateY(${(1-E((t-ls-0.5)/0.4))*30}px)`;
+ note.style.opacity=K.note?E((t-0.3)/0.4)*0.9:0;
+}
+</script></body></html>
