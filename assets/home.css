@@ -10,6 +10,8 @@ main>section.hero{background:var(--ink);color:#fff;padding:22px 0 44px;position:
 .hero .who::before{content:"";flex:0 0 auto;width:12px;height:12px;margin-top:5px;border-radius:50%;border:3px solid var(--red);box-shadow:inset 0 0 0 1.5px var(--ink),inset 0 0 0 6px var(--red)}
 .hero h1{color:#fff;font-size:clamp(27px,8.6vw,40px);line-height:1.32}
 .hero h1 em{color:var(--red)}
+.hero h1 .who{display:block;margin-bottom:12px;letter-spacing:0;text-wrap:wrap}
+.hero h1 .who::before{display:inline-block;vertical-align:-1px;margin-top:0;margin-inline-end:9px}
 .hero .lead{font-size:16px;font-weight:400;line-height:1.8;color:var(--on-dark);max-width:52ch}
 .hero .ctas{margin-top:4px;gap:10px}
 .hero .btn-ghost{color:#fff}
@@ -38,6 +40,8 @@ main>section.hero{background:var(--ink);color:#fff;padding:22px 0 44px;position:
  .hero .txt{gap:18px;align-self:end}
  .hero .who{font-size:15px}
  .hero .who::before{margin-top:6px}
+ .hero h1 .who{margin-bottom:18px}
+ .hero h1 .who::before{margin-top:0}
  .hero h1{font-size:clamp(40px,4.5vw,62px);line-height:1.3}
  .hero .lead{font-size:18px;line-height:1.9}
  .hero .ctas{margin-top:8px;gap:12px}
