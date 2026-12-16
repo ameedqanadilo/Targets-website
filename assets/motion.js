@@ -10,7 +10,7 @@
     var h = document.querySelector('.hero h1, .phero h1, .post-head h1');
     if (!h) return;
     var k = 0, walker = document.createTreeWalker(h, NodeFilter.SHOW_TEXT), nodes = [];
-    while (walker.nextNode()) nodes.push(walker.currentNode);
+    while (walker.nextNode()) { if (!walker.currentNode.parentNode.closest('.who')) nodes.push(walker.currentNode); } /* the small .who line inside the H1 stays still */
     nodes.forEach(function (t) {
       var parts = t.nodeValue.split(/(\s+)/), frag = document.createDocumentFragment();
       parts.forEach(function (w) {
