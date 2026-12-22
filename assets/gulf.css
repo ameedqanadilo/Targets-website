@@ -1,0 +1,15 @@
+/* Gulf SEO additions: country links in the footer, the auto-reply trial steps, country pages. Reuses site.css tokens. */
+footer nav.countries{border-top:1px solid var(--charcoal);padding-top:14px}
+footer nav.countries a{font-size:14px;color:var(--mid)}
+footer nav.countries a:hover{color:#fff}
+.process .trial-note{color:var(--muted);font-size:15.5px;line-height:1.9;max-width:70ch;border-inline-start:3px solid var(--red);padding-inline-start:14px}
+.process .ctas{display:flex;flex-wrap:wrap;gap:12px}
+main>section.more-posts{background:var(--soft);padding:clamp(56px,7vw,96px) 0}
+.more-posts .wrap{display:flex;flex-direction:column;gap:28px}
+.more-posts .card{border-color:transparent}
+/* Country pages: long-form section reuses blog.css .post-body */
+.market{background:var(--white)}
+.market .post-body{padding-top:clamp(44px,6vw,80px);padding-bottom:clamp(44px,6vw,80px)}
+.market .post-body h2{margin-top:8px}
+.market .post-body h3{font-size:clamp(18px,2.2vw,22px);line-height:1.5;margin-top:10px}
+.post-body .disclaim{font-size:14.5px;color:var(--muted)}
