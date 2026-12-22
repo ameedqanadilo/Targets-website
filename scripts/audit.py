@@ -60,8 +60,10 @@ class Page(HTMLParser):
         return values[0]
 
 
-pages = {p.resolve(): Page(p) for p in ROOT.rglob('index.html')}
-assert len(pages) == 17, 'Update expected page count when adding routes'
+# /marsa/ is a separate app section (own design, kept out of the sitemap on purpose).
+pages = {p.resolve(): Page(p) for p in ROOT.rglob('index.html')
+         if p.relative_to(ROOT).parts[0] not in ('marsa', '.git')}
+assert len(pages) == 32, 'Update expected page count when adding routes'
 canonicals, titles, descriptions = set(), set(), set()
 links_checked = 0
 for path, page in pages.items():
@@ -72,8 +74,8 @@ for path, page in pages.items():
     assert doc['lang'] == expected_lang
     assert doc['dir'] == ('ltr' if expected_lang == 'en' else 'rtl')
     assert len(page.ids) == len(set(page.ids)), (rel, 'duplicate IDs')
-    assert page.headings.count(1) == 1 and page.headings[0] == 1
-    assert all(b <= a + 1 for a, b in zip(page.headings, page.headings[1:]))
+    assert page.headings.count(1) == 1 and page.headings[0] == 1, (rel, 'one H1 first')
+    assert all(b <= a + 1 for a, b in zip(page.headings, page.headings[1:])), (rel, 'heading order')
     assert any(a.get('id') == 'main-content' for a in page.tags('main'))
     assert any(a.get('class') == 'skip-link' and a.get('href') == '#main-content'
                for a in page.tags('a'))
@@ -93,8 +95,9 @@ for path, page in pages.items():
     assert page.metadata('og:url') == url
     alternates = {a['hreflang']: a['href'] for a in page.tags('link')
                   if a.get('rel') == 'alternate'}
-    if rel.parts[0] not in ('privacy', 'blog'):  # Arabic-only sections
-        assert set(alternates) == {'ar', 'en', 'x-default'}
+    # Single-language sections: bilingual legal pages, the Arabic blog and the Arabic country pages.
+    if rel.parts[0] not in ('privacy', 'terms', 'data-deletion', 'blog', 'sa', 'ae', 'kw', 'qa', 'us'):
+        assert set(alternates) == {'ar', 'en', 'x-default'}, (rel, alternates)
         assert alternates[expected_lang] == url
         assert alternates['x-default'] == alternates['ar']
         for language in ('ar', 'en'):
