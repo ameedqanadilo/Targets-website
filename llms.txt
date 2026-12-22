@@ -1,14 +1,21 @@
 # Targets Agency
 
-> Targets (تارجت) is a digital marketing agency with a team from Palestine and Jordan. It works with small and medium businesses in Jordan, Palestine, the Gulf and with Arab business owners in the United States. Prices start from $200; the final price depends on the service and the size of the work.
+> Targets (تارجت) is a digital marketing agency with a team from Palestine and Jordan. It works online with small and medium businesses in the Gulf (Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Oman), Jordan and Palestine, and with Arab business owners in the United States. Prices start from $200 per month; every client gets a quote (no fixed packages). Invoices are in US dollars; ad budgets are paid by the client directly to the ad platform.
 
 Contact: WhatsApp +962 78 756 2587 · info@targetsagency.com · Meetings are online.
 
 ## Services
-- [Ads management (Meta, TikTok, Google)](https://targetsagency.com/ads/): campaigns on Facebook, Instagram, TikTok and Google, measured from the first click to the sale, with a clear monthly report. English: https://targetsagency.com/en/ads/
+- [Ads management (Instagram, TikTok, Facebook, Google)](https://targetsagency.com/ads/): campaigns measured from the first click to the sale, with a clear monthly report. From $200 per month. Targets does not manage Snapchat ads. English: https://targetsagency.com/en/ads/
 - [Websites and online stores](https://targetsagency.com/web/): Arabic and English sites and stores, fast on mobile, connected to WhatsApp, ads and online payments. English: https://targetsagency.com/en/web/
 - [Mobile apps](https://targetsagency.com/apps/): Android and iPhone apps in Arabic and English with payments, notifications and a dashboard. English: https://targetsagency.com/en/apps/
-- [Automated message replies](https://targetsagency.com/automation/): instant replies on Messenger and Instagram (WhatsApp and TikTok can be connected), alerts when a customer is ready to buy, and a simple daily report. A 7-day free trial on your page is available. English: https://targetsagency.com/en/automation/
+- [Automated message replies](https://targetsagency.com/automation/): instant replies on Messenger and Instagram (WhatsApp and TikTok can be connected), alerts when a customer is ready to buy, and a simple daily report. Store data (products, prices, stock) can be connected as far as the store platform allows (e.g. Salla, Zid, Shopify). Free one-week trial, then from $200 per month. English: https://targetsagency.com/en/automation/
+
+## Country pages (Arabic)
+- [Saudi Arabia: digital marketing for Saudi businesses](https://targetsagency.com/sa/): TikTok/Instagram/Google ads, stores with mada/COD, WhatsApp auto-reply, Saudi seasons.
+- [UAE: digital marketing agency for Dubai and the Emirates](https://targetsagency.com/ae/): bilingual Arabic/English campaigns and stores.
+- [Kuwait: e-marketing for Instagram-led businesses](https://targetsagency.com/kw/): Instagram/WhatsApp selling, KNET/COD stores, Kuwaiti seasons.
+- [Qatar: digital marketing for Doha businesses](https://targetsagency.com/qa/): small, bilingual audience; creative refresh and frequency control.
+- [United States: digital marketing for Arab business owners](https://targetsagency.com/us/): Arabic and English campaigns, local search, time-zone friendly meetings.
 
 ## About
 - [About and contact](https://targetsagency.com/about/) · English: https://targetsagency.com/en/about/
@@ -20,6 +27,13 @@ Contact: WhatsApp +962 78 756 2587 · info@targetsagency.com · Meetings are onl
 - [Online store or just an Instagram page?](https://targetsagency.com/blog/store-or-instagram/)
 - [Auto-reply on WhatsApp and Instagram for shops](https://targetsagency.com/blog/auto-reply-for-shops/)
 - [Slow replies lose sales: 5 fixes](https://targetsagency.com/blog/slow-replies-lost-sales/)
+- [How much does Facebook ads management cost?](https://targetsagency.com/blog/facebook-ads-management-cost/)
+- [A website for a small business: when you need it and what it should include](https://targetsagency.com/blog/small-business-website/)
+- [Ads management prices in the Gulf 2027: what you pay for](https://targetsagency.com/blog/ads-management-prices/)
+- [WhatsApp auto-reply for online stores: a practical guide](https://targetsagency.com/blog/whatsapp-auto-reply-for-stores/)
+- [Instagram and TikTok ad costs in Saudi Arabia, and how to split the budget](https://targetsagency.com/blog/instagram-tiktok-ads-saudi/)
+- [Instagram auto-reply: when it helps and when it hurts](https://targetsagency.com/blog/instagram-auto-reply/)
 
 ## Optional
 - [Privacy policy](https://targetsagency.com/privacy/)
+- [Terms](https://targetsagency.com/terms/) · [Data deletion](https://targetsagency.com/data-deletion/)

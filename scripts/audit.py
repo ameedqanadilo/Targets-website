@@ -63,7 +63,7 @@ class Page(HTMLParser):
 # /marsa/ is a separate app section (own design, kept out of the sitemap on purpose).
 pages = {p.resolve(): Page(p) for p in ROOT.rglob('index.html')
          if p.relative_to(ROOT).parts[0] not in ('marsa', '.git')}
-assert len(pages) == 23, 'Update expected page count when adding routes'
+assert len(pages) == 32, 'Update expected page count when adding routes'
 canonicals, titles, descriptions = set(), set(), set()
 links_checked = 0
 for path, page in pages.items():
