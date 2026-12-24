@@ -1,9 +1,11 @@
-/* Measurement: Google Ads + Meta Pixel + TikTok Pixel.
+/* Measurement: Google Ads + Google Analytics 4 + Meta Pixel + TikTok Pixel.
    Page views, service-page views and WhatsApp contact clicks. */
 window.dataLayer = window.dataLayer || [];
 function gtag(){ dataLayer.push(arguments); }
 gtag('js', new Date());
 gtag('config', 'AW-18506972459');
+/* Google Analytics 4 (property targetsagency.com): visits and where they come from. */
+gtag('config', 'G-GW3NG02Q4Z');
 
 /* Meta Pixel (Targets Agency) — used for retargeting site visitors. */
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -35,6 +37,7 @@ document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a[href*="wa.me/"]');
   if (!a) return;
   gtag('event', 'conversion', { send_to: 'AW-18506972459/5IVUCN7vypodEKv65_hE' });
+  gtag('event', 'generate_lead', { method: 'whatsapp' });
   fbq('track', 'Contact');
   ttq.track('Contact', { contents: [{ content_id: 'whatsapp', content_name: 'WhatsApp' }], content_type: 'product' });
 });
@@ -43,6 +46,7 @@ document.addEventListener('click', function (e) {
 document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a[href^="mailto:"]');
   if (!a) return;
+  gtag('event', 'generate_lead', { method: 'email' });
   if (window.fbq) fbq('track', 'Contact', { content_name: 'Email' });
   if (window.ttq) ttq.track('Contact', { contents: [{ content_id: 'email', content_name: 'Email' }], content_type: 'product' });
 });
