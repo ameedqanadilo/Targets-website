@@ -13,3 +13,7 @@ main>section.more-posts{background:var(--soft);padding:clamp(56px,7vw,96px) 0}
 .market .post-body h2{margin-top:8px}
 .market .post-body h3{font-size:clamp(18px,2.2vw,22px);line-height:1.5;margin-top:10px}
 .post-body .disclaim{font-size:14.5px;color:var(--muted)}
+
+/* Email alternative under the closing call to action */
+.cta .cta-alt{font-size:15px;font-weight:500;color:var(--ink);margin:0}
+.cta .cta-alt a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}

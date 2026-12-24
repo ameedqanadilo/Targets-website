@@ -38,3 +38,11 @@ document.addEventListener('click', function (e) {
   fbq('track', 'Contact');
   ttq.track('Contact', { contents: [{ content_id: 'whatsapp', content_name: 'WhatsApp' }], content_type: 'product' });
 });
+
+/* Email links: count as a contact for Meta and TikTok (not the WhatsApp Google Ads conversion). */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="mailto:"]');
+  if (!a) return;
+  if (window.fbq) fbq('track', 'Contact', { content_name: 'Email' });
+  if (window.ttq) ttq.track('Contact', { contents: [{ content_id: 'email', content_name: 'Email' }], content_type: 'product' });
+});
