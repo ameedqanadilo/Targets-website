@@ -67,4 +67,4 @@ Cloudflare Pages deployment remains unchanged: no build command, repository root
 - Monthly terms: monthly services renew month by month with no long contract; to stop, two weeks' notice before the month ends. The wording lives in the FAQ (visible + FAQPage JSON-LD) of both homepages, `ads/`, `automation/`, `about/` and their English versions, and in the homepage pricing block. Keep them identical.
 - Share images: every page except the two homepages has its own 1200×630 image in `assets/og/<path-with-dashes>.png` (generated from the page title). A new page needs its own image, or point it at `assets/og.png`.
 - The closing red band on every page has an email alternative (`.cta-alt`, styled in `assets/gulf.css`). `assets/track.js` reports `mailto:` clicks to Meta and TikTok as `Contact`; the Google Ads conversion stays WhatsApp-only.
-- GA4 is not installed yet (no Measurement ID).
+- GA4: property "targetsagency.com", Measurement ID `G-GW3NG02Q4Z`, configured in `assets/track.js` through the same Google tag as Google Ads. WhatsApp and email clicks send `generate_lead` (method whatsapp / email); mark it as a key event in Analytics.
